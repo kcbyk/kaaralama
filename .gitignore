@@ -1,0 +1,7 @@
+.env
+server/.env
+node_modules/
+server/node_modules/
+app/build/
+app/.dart_tool/
+*.apk
