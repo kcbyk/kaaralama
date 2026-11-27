@@ -44,7 +44,7 @@ class _LobbySectionState extends State<_LobbySection> {
   @override
   void initState() {
     super.initState();
-    _nickCtrl = TextEditingController(text: widget.client.playerName);
+    _nickCtrl = TextEditingController(text: widget.client.playerName == '' ? '' : widget.client.playerName);
     _nickFocus.addListener(() {
       if (mounted) setState(() => _focused = _nickFocus.hasFocus);
     });
@@ -129,6 +129,12 @@ class _LobbySectionState extends State<_LobbySection> {
                                     counterText: '',
                                     border: InputBorder.none,
                                     contentPadding: EdgeInsets.symmetric(vertical: 2),
+                                    hintText: 'İsim giriniz',
+                                    hintStyle: TextStyle(
+                                      fontSize: 18,
+                                      fontWeight: FontWeight.w400,
+                                      color: Color(0xFFBBBBCC),
+                                    ),
                                   ),
                                 ),
                               ),

@@ -25,7 +25,7 @@ class GameClient extends ChangeNotifier {
   SubView subView = SubView.lobby;
 
   String selfId = '';
-  String playerName = 'Elif';
+  String playerName = '';
   int avatarColor = 0xFFFFCF33;
 
   String? roomCode;
