@@ -395,42 +395,27 @@ class KaralamaBrand extends StatelessWidget {
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.start,
         children: [
-          Row(
-            crossAxisAlignment: CrossAxisAlignment.center,
+          Stack(
+            clipBehavior: Clip.none,
             children: [
-              ClipRRect(
-                borderRadius: BorderRadius.circular(16),
-                child: Image.asset(
-                  'assets/logo.png',
-                  width: 56,
-                  height: 56,
-                  fit: BoxFit.cover,
+              Positioned(
+                left: -4,
+                top: 38,
+                child: SizedBox(
+                  width: 210,
+                  height: 20,
+                  child: CustomPaint(painter: const _MarkerWavePainter()),
                 ),
               ),
-              const SizedBox(width: 12),
-              Stack(
-                clipBehavior: Clip.none,
-                children: [
-                  Positioned(
-                    left: -4,
-                    top: 38,
-                    child: SizedBox(
-                      width: 210,
-                      height: 20,
-                      child: CustomPaint(painter: const _MarkerWavePainter()),
-                    ),
-                  ),
-                  const Text(
-                    'Karalama',
-                    style: TextStyle(
-                      fontSize: 54,
-                      height: 1.0,
-                      fontWeight: FontWeight.w800,
-                      letterSpacing: -2.0,
-                      color: AppTheme.ink,
-                    ),
-                  ),
-                ],
+              const Text(
+                'Karalama',
+                style: TextStyle(
+                  fontSize: 54,
+                  height: 1.0,
+                  fontWeight: FontWeight.w800,
+                  letterSpacing: -2.0,
+                  color: AppTheme.ink,
+                ),
               ),
             ],
           ),
